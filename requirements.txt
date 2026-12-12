@@ -1,0 +1,5 @@
+pymupdf>=2.0
+fonttools>=4.68
+pyphen>=0.18
+numpy>=2.0
+requests>=2.32

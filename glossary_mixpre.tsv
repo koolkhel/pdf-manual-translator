@@ -1,0 +1,89 @@
+# English<TAB>Russian. Only the entries whose English term occurs in a batch are sent with it.
+User Guide	Руководство пользователя
+recorder	рекордер
+mixer	микшер
+mixer-recorder	микшер-рекордер
+USB audio interface	USB-аудиоинтерфейс
+audio interface	аудиоинтерфейс
+preamp	предусилитель
+gain	усиление
+trim	подстройка усиления
+fader	фейдер
+pan	панорама
+low cut	срез НЧ
+low-cut filter	фильтр среза НЧ
+limiter	лимитер
+phantom power	фантомное питание
+plug-in-power	питание PiP (plug-in power)
+headphone output	выход на наушники
+headphones	наушники
+headphone knob	регулятор наушников
+channel knob	ручка канала
+knob	ручка
+encoder	энкодер
+touchscreen	сенсорный экран
+channel	канал
+channel screen	экран канала
+track	дорожка
+ISO	ISO (отдельная дорожка)
+mix	микс
+bus	шина
+solo	соло
+mute	отключение звука
+arm	подготовка к записи
+record arm	подготовка к записи
+transport controls	кнопки транспорта
+playback	воспроизведение
+sample rate	частота дискретизации
+bit depth	разрядность
+32-bit float	32-бит с плавающей точкой
+timecode	тайм-код
+frame rate	частота кадров
+jam	синхронизация тайм-кода
+SD card	SD-карта
+thumbdrive	USB-накопитель
+USB drive	USB-накопитель
+battery sled	батарейный модуль
+plugin	плагин
+preset	пресет
+project	проект
+metering	индикация уровня
+meter	индикатор уровня
+ballistics	баллистика индикатора
+peak	пик
+clipping	перегрузка
+headroom	запас по уровню
+dynamic range	динамический диапазон
+noise floor	уровень собственных шумов
+line level	линейный уровень
+mic level	микрофонный уровень
+balanced	симметричный
+unbalanced	несимметричный
+connector	разъём
+jack	разъём
+input	вход
+output	выход
+return	возврат
+monitoring	мониторинг
+camera return	возврат с камеры
+file split	разбиение файла
+cue mark	метка
+pre-roll	предзапись
+overdub	наложение
+bounce	сведение
+reverb	реверберация
+metronome	метроном
+slate	слейт
+tone	тон
+firmware	прошивка
+shortcut	быстрая клавиша
+star shortcut	быстрая клавиша-звёздочка
+control surface	панель управления
+keypad	клавишная панель
+mount	крепление
+tripod	штатив
+link	связать
+linking	связывание
+ambisonics	амбисоника
+binaural	бинауральный
+factory default	заводская настройка

@@ -1,0 +1,8 @@
+# source manuals and everything derived from them stay local
+*.pdf
+work*/
+out/
+
+__pycache__/
+.venv/
+.DS_Store
